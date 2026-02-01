@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rumesa | Computer Science Student | Internship 2025–2026</title>
+<meta name="description" content="Computer Science undergraduate seeking internship opportunities in Web Development, Software Engineering, AI/ML.">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+  background:#f7fafc;
+  color:#2d3748;
+  line-height:1.7;
+}
+
+/* NAVBAR */
+.navbar{
+  position:fixed;
+  top:0;width:100%;
+  background:#fff;
+  box-shadow:0 2px 15px rgba(0,0,0,.08);
+  z-index:1000;
+}
+.nav-container{
+  max-width:1200px;
+  margin:auto;
+  padding:1rem 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo{
+  font-size:1.7rem;
+  font-weight:700;
+  color:#3182ce;
+  text-decoration:none;
+}
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:2rem;
+}
+.nav-links a{
+  text-decoration:none;
+  color:#2d3748;
+  font-weight:500;
+}
+.nav-links a:hover{color:#3182ce}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  background:linear-gradient(135deg,#4299e1,#3182ce);
+  color:#fff;
+  text-align:center;
+  padding:0 5%;
+}
+.hero-content{max-width:900px;margin:auto}
+.hero h1{font-size:clamp(3rem,7vw,4.5rem)}
+.hero h2{font-weight:400;margin:1rem 0 2rem}
+
+.btn{
+  display:inline-block;
+  padding:.9rem 2.3rem;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:600;
+  margin:.3rem;
+  cursor:pointer;
+  transition:.3s;
+}
+.btn-primary{background:#fff;color:#2d3748}
+.btn-outline{border:2px solid #fff;color:#fff}
+.btn:hover{transform:translateY(-4px)}
+
+/* COMMON */
+section{padding:100px 5%}
+.container{max-width:1200px;margin:auto}
+.section-title{
+  text-align:center;
+  font-size:2.5rem;
+  margin-bottom:3rem;
+  position:relative;
+}
+.section-title::after{
+  content:'';
+  width:80px;height:4px;
+  background:#3182ce;
+  position:absolute;
+  left:50%;bottom:-12px;
+  transform:translateX(-50%);
+}
+
+/* ABOUT */
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:4rem;
+  align-items:center;
+}
+.about-img{
+  width:100%;
+  max-width:400px;
+  border-radius:16px;
+  box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+.about-text h3{color:#3182ce;margin-bottom:1rem}
+
+/* SKILLS */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:2rem;
+}
+.skill-card{
+  background:#fff;
+  padding:2rem;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+  transition:.3s;
+}
+.skill-card:hover{transform:translateY(-8px)}
+.skill-icon{font-size:2.5rem;color:#3182ce;margin-bottom:1rem}
+
+/* PROJECTS */
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:2rem;
+}
+.project-card{
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+.project-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+.project-content{padding:1.5rem}
+.tag{
+  display:inline-block;
+  background:#e2e8f0;
+  padding:.4rem .9rem;
+  border-radius:50px;
+  font-size:.85rem;
+  margin:.2rem;
+}
+
+/* CONTACT */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:3rem;
+}
+.social-links a{
+  font-size:1.8rem;
+  margin-right:1rem;
+  color:#3182ce;
+}
+.contact-details i{color:#3182ce;margin-right:.6rem}
+
+/* FOOTER */
+footer{
+  background:#2d3748;
+  color:#fff;
+  text-align:center;
+  padding:2rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#" class="logo">Rumesa</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm Rumesa</h1>
+    <h2>Computer Science Undergraduate • Internship 2025–2026</h2>
+    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+    <label for="resumeUpload" class="btn btn-outline">Upload Resume</label>
+    <input type="file" id="resumeUpload" hidden>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <img src="data:image/jpeg;base64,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" class="about-img">
+      <div class="about-text">
+        <h3>Computer Science Student</h3>
+        <p>I am a Computer Science undergraduate with strong interest in Web Development and Artificial Intelligence.</p>
+        <p>Actively seeking internship opportunities for 2025–2026.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:#fff">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><div class="skill-icon"><i class="fab fa-html5"></i></div>HTML & CSS</div>
+      <div class="skill-card"><div class="skill-icon"><i class="fab fa-js"></i></div>JavaScript</div>
+      <div class="skill-card"><div class="skill-icon"><i class="fas fa-brain"></i></div>AI Concepts</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- WEBSITE PROJECT -->
+      <div class="project-card">
+        <img src="website.png">
+        <div class="project-content">
+          <h3>Professional Portfolio Website</h3>
+          <p>Responsive personal portfolio built using HTML, CSS and modern UI design principles.</p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+        </div>
+      </div>
+
+      <!-- AI PROJECT -->
+      <div class="project-card">
+        <img src="ai projects.png">
+        <div class="project-content">
+          <h3>AI Resume Screening System</h3>
+          <p>Basic AI-based system to analyze resumes and shortlist candidates using keyword matching.</p>
+          <span class="tag">AI</span>
+          <span class="tag">Python</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:#edf2f7">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-grid">
+      <div>
+        <h3>Let’s Connect</h3>
+        <p>Open to internship and learning opportunities.</p>
+        <div class="social-links">
+          <a href="https://github.com/"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/rumesa-farid-6973b6291/?skipRedirect=true"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:rumesa.cs.student@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="contact-details">
+        <p><i class="fas fa-envelope"></i> rumesa.cs.student@gmail.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+   2025 Rumesa 
+</footer>
+
+</body>
+</html>
